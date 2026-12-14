@@ -1,0 +1,114 @@
+================================================================================
+  ⚠️ 重要提示：表盘安装目前仅支持【安卓】及【鸿蒙 4.3 及以下】系统的手机
+     （暂不支持 iOS / 苹果手机，以及鸿蒙 5.0 / HarmonyOS NEXT 及以上系统）
+================================================================================
+  华为 WATCH FIT 2 / FIT 3 / FIT 4 全系列表盘分类合集
+  作者 / Author : wueiiang
+  适配规格      :
+    - HUAWEI WATCH FIT 3 / FIT 4 : 408×480 / HWHD13 / v2.1.1 & v2.8.1（含 AOD 息屏常亮）
+    - HUAWEI WATCH FIT 2         : 336×480 / HWHD11 / v2.1.1（含 AOD 息屏常亮）
+  包含数量      : 11 款造型设计 · 共 58 个独立 .hwt 表盘文件（已按系列与机型分类）
+  文档更新      : 2026-12-14（补充系统限制说明 & 新增 09 胖胖数字扫秒表盘 & 腕连手表助手教程）
+================================================================================
+
+【一、安装教程（推荐使用腕连手表助手）】
+
+■ 方式一：使用「腕连手表助手」安装表盘（推荐，手机端直接推送，无需电脑）
+  - 腕连社区官网       ：https://ws.fseatech.cn
+  - 手机应用 APK 下载页：https://ws.fseatech.cn/apk-resources
+
+  安装步骤：
+  1. 下载并安装工具：用安卓手机浏览器访问上方腕连社区官网（或直接打开 APK 下载页），下载并安装最新版「腕连手表助手」。
+  2. 下载表盘文件到本地：在本网盘合集中按你的手表型号下载对应的 `.hwt` 表盘文件并保存到手机本地存储（注意区分分辨率）：
+     - HUAWEI WATCH FIT 3 / FIT 4 ：选文件名含 `_Fit3.hwt`（408×480）
+     - HUAWEI WATCH FIT 2         ：选文件名含 `_Fit2.hwt`（336×480）
+     （若下载了 `07_一键打包合集` 里的 `.zip` 压缩包，请先在手机文件管理中解压出 `.hwt` 文件）
+  3. 连接手表：打开「腕连手表助手」，按提示授予蓝牙、位置与存储权限，保持手机蓝牙开启并与你的华为手表完成连接。
+  4. 导入并推送表盘：在「腕连手表助手」中进入表盘安装 / 本地导入功能，选择手机本地刚下载好的 `.hwt` 文件，点击安装/推送至手表并等待进度条走完。
+  5. 表端验证：推送完成后在手表上切换至新表盘，检查亮屏显示、AOD 息屏常亮、扫秒/跳秒动效以及长按自定义控件是否正常。
+
+  * 常见问题提示：
+    - 推送期间请保持手表亮屏或与手机近距离连接，并确保手表电量充足；
+    - 切勿跨机型混用分辨率（Fit 3/4 与 Fit 2 不可互装）；
+    - 如遇新版固件限制或传输异常，可前往腕连社区官网（https://ws.fseatech.cn）查看新版助手更新与社区兼容说明。
+
+■ 方式二：使用 Gadgetbridge 等开源工具侧载（进阶备选）
+  - Android 端也可使用支持华为穿戴协议的开源工具（如 Gadgetbridge）导入对应分辨率的 `.hwt` 表盘推送至手表。部分设备/固件版本需提前处理密钥配对，普通用户优先推荐上方「腕连手表助手」。
+
+■ 安装建议
+  - 首次安装建议先单次导入 1 个表盘确认亮屏、AOD 息屏、动态效果及长按切换无误后，再批量安装其他配色。
+
+--------------------------------------------------------------------------------
+【二、合集结构与全部表盘清单】
+
+■ 01｜Nothing 风格表盘合集（5 款·已扩边满屏适配 + 整合辉光大字点阵）
+  将原 4 款 Nothing 点阵表盘的控件与数字边界统一向外扩展至贴近屏幕边缘，
+  提升全屏屏占比，并把「辉光大字点阵（MegaDot）」正式整合进 Nothing 合集：
+  1. NothingSolaris（双环点阵日晷·贴边版）
+     - Fit 3/4：NothingSolaris_Fit3.hwt / _MONO_Fit3.hwt / _NIXIE_Fit3.hwt / _VOLT_Fit3.hwt
+     - Fit 2  ：NothingSolaris_Fit2.hwt（红黑）
+  2. NothingMatrix（四宫格暗红点阵·贴边版，1Hz 闪烁冒号）
+     - Fit 3/4：NothingMatrix_Fit3.hwt / _MONO_Fit3.hwt / _NIXIE_Fit3.hwt / _VOLT_Fit3.hwt
+     - Fit 2  ：NothingMatrix_Fit2.hwt（红黑）
+  3. NothingDial（左数字+右遥测分栏·贴边版，每秒走针动画）
+     - Fit 3/4：NothingDial_Fit3.hwt / _MONO_Fit3.hwt / _NIXIE_Fit3.hwt / _VOLT_Fit3.hwt
+     - Fit 2  ：NothingDial_Fit2.hwt（红黑）
+  4. NothingMono（红圆视觉锚点极简·贴边版）
+     - Fit 3/4：NothingMono_Fit3.hwt / _MONO_Fit3.hwt / _NIXIE_Fit3.hwt / _VOLT_Fit3.hwt
+     - Fit 2  ：NothingMono_Fit2.hwt（红黑）
+  5. MegaDot（辉光大字点阵·双倍点距满屏版）
+     - Fit 3/4：MegaDot_Fit3.hwt（辉光红）/ MegaDot_PURE_Fit3.hwt（纯白）/ MegaDot_CYBER_Fit3.hwt（赛博青）
+     - Fit 2  ：MegaDot_Fit2.hwt / MegaDot_PURE_Fit2.hwt / MegaDot_CYBER_Fit2.hwt
+
+■ 02｜全屏竖纹极简（ScanTall · 3 配色 × 双机型 = 6 包）
+  - Fit 3/4：ScanTall_Fit3.hwt（冰青蓝）/ ScanTall_MONO_Fit3.hwt（极简银白）/ ScanTall_PLASMA_Fit3.hwt（低饱和落日炽焰）
+  - Fit 2  ：ScanTall_Fit2.hwt / ScanTall_MONO_Fit2.hwt / ScanTall_PLASMA_Fit2.hwt
+  - 特点   ：顺应 Fit 3/4 (R108) 与 Fit 2 (R84/R86) 原生圆角玻璃曲率变形、6px 光学光栅竖纹、1Hz 中轴呼吸微缝、线框 AOD。
+
+■ 03｜苹果流体双色（FluxSplit · 3 配色 × 双机型 = 6 包）
+  - Fit 3/4：FluxSplit_Fit3.hwt（烈焰橙）/ Flux_TITAN_Fit3.hwt（钛银黑白）/ Flux_OCEAN_Fit3.hwt（深海青）
+  - Fit 2  ：FluxSplit_Fit2.hwt / Flux_TITAN_Fit2.hwt / Flux_OCEAN_Fit2.hwt
+  - 特点   ：对标 watchOS 11 Flux，采用 Apple SF Pro Rounded Heavy 饱满圆角撞色大字与中轴 1Hz 流光脉冲线。
+
+■ 04｜苹果 Ultra 模块化（UltraModular · 3 配色 × 双机型 = 6 包）
+  - Fit 3/4：UltraModular_Fit3.hwt（高能橙）/ Ultra_TITAN_Fit3.hwt（钛银白）/ Ultra_NIGHT_Fit3.hwt（护眼夜红）
+  - Fit 2  ：UltraModular_Fit2.hwt / Ultra_TITAN_Fit2.hwt / Ultra_NIGHT_Fit2.hwt
+  - 特点   ：左右 24 格贴边刻度条、饱满 HH:MM（1Hz 闪烁冒号）、中置全宽心率+实时秒数卡片、底部 3 枚可自定义同心圆环组件。
+
+■ 05｜竞速斜体运动（NikeCompact · 3 配色 × 双机型 = 6 包）
+  - Fit 3/4：NikeCompact_Fit3.hwt（荧光黄 Volt）/ Nike_MONO_Fit3.hwt（极简白）/ Nike_CRIMSON_Fit3.hwt（绯红青）
+  - Fit 2  ：NikeCompact_Fit2.hwt / Nike_MONO_Fit2.hwt / Nike_CRIMSON_Fit2.hwt
+  - 特点   ：Apple SF Pro Display BlackItalic 粗斜体时间、右上角实时秒数+1Hz 斜杠动效卡片、底部 3 枚可自定义运动胶囊。
+
+■ 06｜全能快捷六圆钮（AppDock · 3 配色 × 双机型 = 6 包）
+  - Fit 3/4：AppDock_Fit3.hwt（苹果彩）/ AppDock_TITAN_Fit3.hwt（钛银白）/ AppDock_NIGHT_Fit3.hwt（暗夜红）
+  - Fit 2  ：AppDock_Fit2.hwt / AppDock_TITAN_Fit2.hwt / AppDock_NIGHT_Fit2.hwt
+  - 特点   ：
+    * 顶部饱满时间 + 实时秒数（1Hz 闪烁冒号）+ 磨砂信息胶囊（星期/日期/天气温度，点击跳转天气）；
+    * 左右 22 格贴合表镜弧度的曲面刻度条（左：电量百分比；右：每日步数目标进度）；
+    * 下半屏 6 枚玻璃质感圆钮（Fit 3/4 为 114×114，Fit 2 为 94×94；默认：心率/步数/睡眠/音乐/闹钟/秒表），
+      6 个槽位均支持长按表盘自定义切换，内置 12 项（6 项实时数据控件 + 6 项原生系统 APP）可选。
+
+■ 09｜胖胖数字扫秒（BubbleSweep · Fit 3 / Fit 4 原生 6Hz 扫秒版 · 2 包）
+  - Fit 3/4：BubbleSweep_ExactCurved_Fit3.hwt（精确贴边弯弧版）/ BubbleSweep_Safe_Fit3.hwt（高兼容稳妥版）
+  - 特点   ：
+    * 珍珠白立体胖胖数字贴边满屏排布，当前实时小时数字自动点亮珊瑚红高亮（24 小时制自动映射到对应 1~12 点位置）；
+    * 支持华为 Fit 3/4 原生 6Hz 扫秒秒针（顺滑连续走针），表盘居中叠加小号 HH:MM 数字时间，并内置低功耗 AOD 息屏常亮；
+    * 四角弧形贴边进度控件支持长按表盘自定义切换显示类型（步数 / 温度天气 / AQI / 电量 / 压力 5 选 1）；
+    * 版本区别：ExactCurved 版支持 1% 精准贴边弯弧电量与 1°C 精准贴边弯弧温度；Safe 版采用固件白名单精简帧，兼容性更高（建议优先体验 ExactCurved，若个别固件出现兼容回退可改用 Safe 版）。
+
+--------------------------------------------------------------------------------
+【三、一键打包合集（目录 07，按机型分包，适合直接下载整包）】
+- Fit 3 / Fit 4 专用：
+  1) 华为Fit3_Fit4_Nothing风格表盘5款合集_by_wueiiang.zip（含 Nothing 4款×4色 + MegaDot 3色，共 19 个表盘）
+  2) 华为Fit3_Fit4_旗舰5款15色表盘合集_by_wueiiang.zip（ScanTall/FluxSplit/UltraModular/NikeCompact/AppDock 各 3 色，共 15 个表盘）
+- Fit 2 专用：
+  1) 华为Fit2_Nothing风格表盘5款合集_by_wueiiang.zip（含 Nothing 4款红黑 + MegaDot 3色，共 7 个表盘）
+  2) 华为Fit2_旗舰5款15色表盘合集_by_wueiiang.zip（上述 5 款旗舰表盘 Fit 2 原生适配版，共 15 个表盘）
+- 新增的 `09_胖胖数字扫秒_BubbleSweep` 表盘请直接在目录 `09_胖胖数字扫秒_BubbleSweep` 中下载。
+
+--------------------------------------------------------------------------------
+【四、协议边界与验证说明】
+1. 选包注意：Fit 3 / Fit 4 请选用文件名含 `_Fit3.hwt` 的表盘（408×480）；Fit 2 请选用含 `_Fit2.hwt` 的表盘（336×480），切勿跨分辨率混用。
+2. 关于 AppDock 圆形按钮可选 APP：华为 `.hwt` v2.1.1 规范仅支持映射系统内置标准 `app_id`（步数/心率/天气/电量/海拔/压力/活动/睡眠/音乐/闹钟/秒表/联系人等），不支持动态枚举手机上新装的第三方 AppGallery 应用，故已在 6 槽位预置全部 12 项常用系统控件与原生 APP 供自由切换。
+3. 检验状态：本合集全部 `.hwt` 文件均已通过离线二进制结构、RLE 像素解码回放、预览图尺寸、单图体积上限、PSRAM 内存估算、AOD 亮屏像素占比与秒级动效校验；`09_胖胖数字扫秒_BubbleSweep` 已针对 Fit 3 实机 6Hz 扫秒协议与内存上限做专项调优。欢迎反馈各机型与固件版本的实机安装与显示效果。
