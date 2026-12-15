@@ -32,6 +32,7 @@ SOURCES = {
     "designer": Path(r"D:\Workspaces\fit3-designer-watchfaces"),
     "bubble_sweep": Path(r"D:\Workspaces\fit3-bubble-sweep"),
     "replica": Path(r"D:\Workspaces\fit3-replica-watchfaces"),
+    "quartet": Path(r"D:\Workspaces\fit3-quartet-replicas"),
     "guide_txt": Path(r"D:\download\使用与安装说明_华为Fit系列全系表盘_by_wueiiang.txt"),
 }
 
@@ -113,6 +114,31 @@ def sync_all() -> tuple[int, int]:
         rep_txt = rep_root / "dist_release" / "使用与安装说明_华为Fit系列复刻8款26包_by_wueiiang.txt"
         if copy_file(rep_txt, wf / "10_经典复刻合集_8款26包" / rep_txt.name):
             copied += 1
+
+    # 11~14 四款精选复刻（战术罗盘黑白6Hz扫秒 / 红粉潮酷叠字 / 佳明点阵战术 / 苹果液态玻璃 = 5 包）
+    q_root = SOURCES["quartet"]
+    if q_root.exists():
+        q_map = [
+            ("TacticalDial_Light_Fit3.hwt", "11_战术罗盘扫秒_TacticalDial"),
+            ("TacticalDial_Dark_Fit3.hwt", "11_战术罗盘扫秒_TacticalDial"),
+            ("KineticDuo_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
+            ("TacticalLCD_Fit3.hwt", "13_佳明点阵战术_TacticalLCD"),
+            ("LiquidGlass_Fit3.hwt", "14_苹果液态玻璃_LiquidGlass"),
+        ]
+        for fname, folder_name in q_map:
+            if copy_file(q_root / "dist" / fname, wf / folder_name / "Fit3_Fit4" / fname):
+                copied += 1
+        if copy_file(q_root / "diag" / "qa_normal_all5.png", pv / "11_预览总览_四款精选复刻5版.png"):
+            copied += 1
+        for p_name in [
+            "11_预览_战术罗盘白_TacticalDial_Light.png",
+            "11_预览_战术罗盘黑_TacticalDial_Dark.png",
+            "12_预览_红粉潮酷叠字_KineticDuo.png",
+            "13_预览_佳明点阵战术_TacticalLCD.png",
+            "14_预览_苹果液态玻璃_LiquidGlass.png",
+        ]:
+            if copy_file(q_root / "diag" / p_name, pv / p_name):
+                copied += 1
 
     # 顶层最新使用与安装说明
     if SOURCES["guide_txt"].exists():
