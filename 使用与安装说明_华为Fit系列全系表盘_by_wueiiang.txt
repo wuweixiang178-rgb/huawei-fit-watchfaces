@@ -7,7 +7,7 @@
   适配规格      :
     - HUAWEI WATCH FIT 3 / FIT 4 : 408×480 / HWHD13 / v2.1.1 & v2.8.1（含 AOD 息屏常亮）
     - HUAWEI WATCH FIT 2         : 336×480 / HWHD11 / v2.1.1（含 AOD 息屏常亮）
-  包含数量      : 15 款核心造型 · 共 63 个（GitHub 含经典复刻共 89 个）独立 .hwt 表盘文件
+  包含数量      : 15 款核心造型 · 共 66 个（GitHub 含经典复刻共 92 个）独立 .hwt 表盘文件
   文档更新      : 2026-12-15（新增 11~14 四款精选复刻：战术罗盘黑白6Hz扫秒、红粉潮酷叠字、佳明点阵战术、苹果液态玻璃）
 ================================================================================
 
@@ -101,9 +101,9 @@
   - Fit 3/4：TacticalDial_Light_Fit3.hwt（冰银白盘）/ TacticalDial_Dark_Fit3.hwt（碳黑战术盘）
   - 特点   ：微网格战术表盘 + 360° 罗盘方位刻度（N/E/S/W）+ 7 日中文星期橙点高亮弧 + 三凹面子盘（步数 / 海拔 m / 实时温度，支持负温显示）+ 国际橙原生 6Hz 扫秒秒针。
 
-■ 12｜红粉潮酷叠字（KineticDuo · Fit 3 / Fit 4 · 1 包）
-  - Fit 3/4：KineticDuo_Fit3.hwt
-  - 特点   ：珊瑚红小时 + 樱花粉分钟超粗叠字排版，纯黑 OLED 环绕式分段刻度条实时映射电量与步数目标。
+■ 12｜潮酷歪斜叠字（KineticDuo · Fit 3 / Fit 4 四配色合集 · 4 包）
+  - Fit 3/4：KineticDuo_Fit3.hwt（红粉原版）/ KineticDuo_Cyber_Fit3.hwt（赛博青绿）/ KineticDuo_Sunset_Fit3.hwt（落日橙金）/ KineticDuo_Violet_Fit3.hwt（电光紫蓝）
+  - 特点   ：超大号对角歪斜强重叠双色数字（带立体暗边切割投影），纯黑 OLED 环绕式分段刻度条实时映射电量与步数目标。
 
 ■ 13｜佳明点阵战术（TacticalLCD · Fit 3 / Fit 4 · 1 包）
   - Fit 3/4：TacticalLCD_Fit3.hwt

@@ -115,13 +115,16 @@ def sync_all() -> tuple[int, int]:
         if copy_file(rep_txt, wf / "10_经典复刻合集_8款26包" / rep_txt.name):
             copied += 1
 
-    # 11~14 四款精选复刻（战术罗盘黑白6Hz扫秒 / 红粉潮酷叠字 / 佳明点阵战术 / 苹果液态玻璃 = 5 包）
+    # 11~14 四款精选复刻（战术罗盘黑白6Hz扫秒 / 歪斜叠字4色 / 佳明点阵战术 / 苹果液态玻璃 = 8 包）
     q_root = SOURCES["quartet"]
     if q_root.exists():
         q_map = [
             ("TacticalDial_Light_Fit3.hwt", "11_战术罗盘扫秒_TacticalDial"),
             ("TacticalDial_Dark_Fit3.hwt", "11_战术罗盘扫秒_TacticalDial"),
             ("KineticDuo_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
+            ("KineticDuo_Cyber_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
+            ("KineticDuo_Sunset_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
+            ("KineticDuo_Violet_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
             ("TacticalLCD_Fit3.hwt", "13_佳明点阵战术_TacticalLCD"),
             ("LiquidGlass_Fit3.hwt", "14_苹果液态玻璃_LiquidGlass"),
         ]
@@ -130,10 +133,15 @@ def sync_all() -> tuple[int, int]:
                 copied += 1
         if copy_file(q_root / "diag" / "qa_normal_all5.png", pv / "11_预览总览_四款精选复刻5版.png"):
             copied += 1
+        if copy_file(q_root / "diag" / "qa_kinetic_4colors.png", pv / "12_预览总览_歪斜叠字四色合集.png"):
+            copied += 1
         for p_name in [
             "11_预览_战术罗盘白_TacticalDial_Light.png",
             "11_预览_战术罗盘黑_TacticalDial_Dark.png",
             "12_预览_红粉潮酷叠字_KineticDuo.png",
+            "12_预览_赛博青绿叠字_KineticDuo_Cyber.png",
+            "12_预览_落日橙金叠字_KineticDuo_Sunset.png",
+            "12_预览_电光紫蓝叠字_KineticDuo_Violet.png",
             "13_预览_佳明点阵战术_TacticalLCD.png",
             "14_预览_苹果液态玻璃_LiquidGlass.png",
         ]:

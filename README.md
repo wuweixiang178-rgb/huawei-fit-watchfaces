@@ -4,7 +4,7 @@
 > 本仓库 `.hwt` 表盘的侧载安装目前**仅支持【安卓（Android）】及【鸿蒙 4.3 及以下】系统的手机**。  
 > 暂不支持 iOS / 苹果手机，以及鸿蒙 5.0 / HarmonyOS NEXT 及以上系统。
 
-本仓库长期维护并同步 **华为 WATCH FIT 2 / FIT 3 / FIT 4** 系列自制与经典复刻表盘，当前共收录 **23 款造型设计 · 89 个独立 `.hwt` 表盘文件**（全部包含 AOD 息屏常亮），并提供完整安装教程与后续更新同步。
+本仓库长期维护并同步 **华为 WATCH FIT 2 / FIT 3 / FIT 4** 系列自制与经典复刻表盘，当前共收录 **23 款造型设计 · 92 个独立 `.hwt` 表盘文件**（全部包含 AOD 息屏常亮），并提供完整安装教程与后续更新同步。
 
 - **作者**：wueiiang（[@wuweixiang178-rgb](https://github.com/wuweixiang178-rgb)）
 - **适配规格**：
@@ -56,7 +56,7 @@ Android 端亦可使用支持华为穿戴协议的开源工具（如 Gadgetbridg
 
 ---
 
-## 三、全套表盘分类目录（共 89 个 `.hwt`）
+## 三、全套表盘分类目录（共 92 个 `.hwt`）
 
 | 分类目录 | 包含款式与特色 | FIT 3 / FIT 4 | FIT 2 | 小计 |
 | --- | --- | :---: | :---: | :---: |
@@ -69,10 +69,10 @@ Android 端亦可使用支持华为穿戴协议的开源工具（如 Gadgetbridg
 | [`09_胖胖数字扫秒_BubbleSweep`](./watchfaces/09_胖胖数字扫秒_BubbleSweep/) | **原生 6Hz 扫秒**、实时小时珊瑚红高亮、居中迷你时钟、四角贴边长按自定义（ExactCurved / Safe 双版） | 2 | — | **2** |
 | [`10_经典复刻合集_8款26包`](./watchfaces/10_经典复刻合集_8款26包/) | AuraGlow / BentoTick / BubbleRing / ChronoEdge(3色) / SheepDepth 景深双羊 / PopMonsters / Fit5Terrain(2色) / Fit5Orbit(3色) | 13 | 13 | **26** |
 | [`11_战术罗盘扫秒_TacticalDial`](./watchfaces/11_战术罗盘扫秒_TacticalDial/) | **黑白双配色 + 原生 6Hz 扫秒**、微网格战术表盘、360° 罗盘刻度、7 日中文星期高亮弧、三凹面仪表子盘（步数/海拔/温度） | 2 | — | **2** |
-| [`12_红粉潮酷叠字_KineticDuo`](./watchfaces/12_红粉潮酷叠字_KineticDuo/) | 珊瑚红 `HH` + 樱花粉 `MM` 超粗叠字排版、纯黑 OLED 环绕式分段刻度条（电量/步数目标/温度） | 1 | — | **1** |
+| [`12_红粉潮酷叠字_KineticDuo`](./watchfaces/12_红粉潮酷叠字_KineticDuo/) | 超大歪斜强重叠叠字 + 4 套配色（红粉原版 / 赛博青绿 / 落日橙金 / 电光紫蓝）+ 纯黑 OLED 环绕式分段刻度条 | 4 | — | **4** |
 | [`13_佳明点阵战术_TacticalLCD`](./watchfaces/13_佳明点阵战术_TacticalLCD/) | 佳明 MIP 点阵战术液晶风、荧光绿表圈定位标、冰蓝点阵大字时间、像素心率 ECG、抖动波形趋势图与全维遥测 | 1 | — | **1** |
 | [`14_苹果液态玻璃_LiquidGlass`](./watchfaces/14_苹果液态玻璃_LiquidGlass/) | **光学液态玻璃特效**（SDF 曲面折射 + 色散微晕 + 双极菲涅尔镜面高光）、玫瑰丝绒渐变底、通透三环活动胶囊与三枚液态玻璃圆形组件 | 1 | — | **1** |
-| **合计** | **23 款造型设计** | **54** | **35** | **89** |
+| **合计** | **23 款造型设计** | **57** | **35** | **92** |
 
 ---
 
@@ -92,7 +92,11 @@ Android 端亦可使用支持华为穿戴协议的开源工具（如 Gadgetbridg
 </table>
 
 <p align="center">
-  <img src="./previews/11_预览总览_四款精选复刻5版.png" width="96%" alt="11~14 四款精选复刻（战术罗盘黑白6Hz扫秒 / 红粉潮酷叠字 / 佳明点阵战术 / 苹果液态玻璃）">
+  <img src="./previews/11_预览总览_四款精选复刻5版.png" width="96%" alt="11~14 四款精选复刻（战术罗盘黑白6Hz扫秒 / 歪斜叠字 / 佳明点阵战术 / 苹果液态玻璃）">
+</p>
+
+<p align="center">
+  <img src="./previews/12_预览总览_歪斜叠字四色合集.png" width="94%" alt="12 KineticDuo 潮酷歪斜叠字四色合集">
 </p>
 
 <p align="center">
