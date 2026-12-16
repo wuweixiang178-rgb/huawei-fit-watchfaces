@@ -127,11 +127,17 @@ def sync_all() -> tuple[int, int]:
             ("KineticDuo_Violet_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
             ("TacticalLCD_Fit3.hwt", "13_佳明点阵战术_TacticalLCD"),
             ("LiquidGlass_Fit3.hwt", "14_苹果液态玻璃_LiquidGlass"),
+            ("SweepLab_A_AngleTest_Fit3.hwt", "99_扫秒帧率实验包_SweepLab"),
+            ("SweepLab_B_Anim24FPS_Fit3.hwt", "99_扫秒帧率实验包_SweepLab"),
         ]
         for fname, folder_name in q_map:
             if copy_file(q_root / "dist" / fname, wf / folder_name / "Fit3_Fit4" / fname):
                 copied += 1
         if copy_file(q_root / "diag" / "qa_normal_all5.png", pv / "11_预览总览_四款精选复刻5版.png"):
+            copied += 1
+        if copy_file(q_root / "diag" / "qa_aod_all5.png", pv / "11_预览总览_四款精选复刻AOD息屏.png"):
+            copied += 1
+        if copy_file(q_root / "diag" / "qa_sweeplabs.png", pv / "99_预览_扫秒帧率实验包AB.png"):
             copied += 1
         if copy_file(q_root / "diag" / "qa_kinetic_4colors.png", pv / "12_预览总览_歪斜叠字四色合集.png"):
             copied += 1
