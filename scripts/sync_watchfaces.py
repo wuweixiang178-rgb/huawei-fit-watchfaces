@@ -53,24 +53,49 @@ def sync_all() -> tuple[int, int]:
     wf = REPO_ROOT / "watchfaces"
     pv = REPO_ROOT / "previews"
 
-    # 01 Nothing 风格（4款×4色 Fit3 + 4款 Fit2）+ MegaDot（3色×2机型）= 26 包
+    # 01 Nothing 风格（4款×4色 Fit3/GT/Watch5 + 4款 Fit2）+ MegaDot（3色×4机型）= 64 包
     nothing_root = SOURCES["nothing"]
     if nothing_root.exists():
-        for p in sorted((nothing_root / "dist_hwt").rglob("*.hwt")):
-            if copy_file(p, wf / "01_Nothing风格表盘合集_5款" / "Fit3_Fit4" / p.name):
-                copied += 1
-        for p in sorted((nothing_root / "dist_hwt_fit2").rglob("*.hwt")):
-            if copy_file(p, wf / "01_Nothing风格表盘合集_5款" / "Fit2" / p.name):
-                copied += 1
+        for src_dir, dst_sub in [
+            ("dist_hwt", "Fit3_Fit4"),
+            ("dist_hwt_fit2", "Fit2"),
+            ("dist_hwt_gt", "GT_Series"),
+            ("dist_hwt_watch5", "Watch5_Watch6"),
+        ]:
+            base_dir = nothing_root / src_dir
+            if base_dir.exists():
+                for p in sorted(base_dir.rglob("*.hwt")):
+                    if copy_file(p, wf / "01_Nothing风格表盘合集_5款" / dst_sub / p.name):
+                        copied += 1
+        if copy_file(
+            nothing_root / "dist_hwt_gt_sim" / "qa_nothing_4protos_gt.png",
+            pv / "01_预览_Nothing风格圆表GT_Watch5_4款.png",
+        ):
+            copied += 1
 
     designer_root = SOURCES["designer"]
     if designer_root.exists():
-        # MegaDot 归入 01_Nothing风格表盘合集_5款
-        for model_dir, sub in [("dist_hwt", "Fit3_Fit4"), ("dist_hwt_fit2", "Fit2")]:
+        # MegaDot 归入 01_Nothing风格表盘合集_5款（含 Fit3/4、Fit2、GT圆表、Watch 5/6）
+        for model_dir, sub in [
+            ("dist_hwt", "Fit3_Fit4"),
+            ("dist_hwt_fit2", "Fit2"),
+            ("dist_hwt_gt", "GT_Series"),
+            ("dist_hwt_watch5", "Watch5_Watch6"),
+        ]:
             base = designer_root / model_dir
+            if not base.exists():
+                continue
             for p in sorted(base.rglob("MegaDot*.hwt")):
                 if copy_file(p, wf / "01_Nothing风格表盘合集_5款" / sub / p.name):
                     copied += 1
+        if copy_file(
+            designer_root / "dist_hwt_gt_sim" / "qa_megadot_3colors_round.png",
+            pv / "01_预览_MegaDot辉光点阵圆表GT_Watch5_3色.png",
+        ):
+            copied += 1
+
+        for model_dir, sub in [("dist_hwt", "Fit3_Fit4"), ("dist_hwt_fit2", "Fit2")]:
+            base = designer_root / model_dir
 
             mapping = [
                 ("ScanTall*", "02_全屏竖纹极简_ScanTall"),
@@ -89,12 +114,21 @@ def sync_all() -> tuple[int, int]:
             if copy_file(p, pv / p.name):
                 copied += 1
 
-    # 09 胖胖数字扫秒（BubbleSweep · Fit 3 / Fit 4 原生 6Hz 扫秒）
+    # 09 胖胖数字扫秒（BubbleSweep · Fit 3/4 + GT圆表 + Watch 5/6）
     bs_root = SOURCES["bubble_sweep"]
     if bs_root.exists():
-        for fname in ["BubbleSweep_ExactCurved_Fit3.hwt", "BubbleSweep_Safe_Fit3.hwt"]:
-            if copy_file(bs_root / "dist" / fname, wf / "09_胖胖数字扫秒_BubbleSweep" / "Fit3_Fit4" / fname):
+        for fname, sub in [
+            ("BubbleSweep_ExactCurved_Fit3.hwt", "Fit3_Fit4"),
+            ("BubbleSweep_Safe_Fit3.hwt", "Fit3_Fit4"),
+            ("BubbleSweep_ExactCurved_GT.hwt", "GT_Series"),
+            ("BubbleSweep_Safe_GT.hwt", "GT_Series"),
+            ("BubbleSweep_ExactCurved_Watch5.hwt", "Watch5_Watch6"),
+            ("BubbleSweep_Safe_Watch5.hwt", "Watch5_Watch6"),
+        ]:
+            if copy_file(bs_root / "dist" / fname, wf / "09_胖胖数字扫秒_BubbleSweep" / sub / fname):
                 copied += 1
+        if copy_file(bs_root / "diag" / "qa_round_bubblesweep.png", pv / "09_预览_胖胖数字扫秒圆表GT_Watch5.png"):
+            copied += 1
         for src_name, dst_name in [
             ("封面_竖版3比4_华为Fit系列_胖胖数字扫秒表盘.png", "09_封面_竖版3比4_胖胖数字扫秒表盘.png"),
             ("封面_横版4比3_华为Fit系列_胖胖数字扫秒表盘.png", "09_封面_横版4比3_胖胖数字扫秒表盘.png"),
@@ -127,8 +161,9 @@ def sync_all() -> tuple[int, int]:
             ("KineticDuo_Violet_Fit3.hwt", "12_红粉潮酷叠字_KineticDuo"),
             ("TacticalLCD_Fit3.hwt", "13_佳明点阵战术_TacticalLCD"),
             ("LiquidGlass_Fit3.hwt", "14_苹果液态玻璃_LiquidGlass"),
+            ("ElPrimero30Hz_Fit3.hwt", "15_高频陀飞轮30Hz_ElPrimero30Hz"),
             ("SweepLab_A_AngleTest_Fit3.hwt", "99_扫秒帧率实验包_SweepLab"),
-            ("SweepLab_B_Anim24FPS_Fit3.hwt", "99_扫秒帧率实验包_SweepLab"),
+            ("SweepLab_C_30vs60Hz_Fit3.hwt", "99_扫秒帧率实验包_SweepLab"),
         ]
         for fname, folder_name in q_map:
             if copy_file(q_root / "dist" / fname, wf / folder_name / "Fit3_Fit4" / fname):
@@ -137,7 +172,9 @@ def sync_all() -> tuple[int, int]:
             copied += 1
         if copy_file(q_root / "diag" / "qa_aod_all5.png", pv / "11_预览总览_四款精选复刻AOD息屏.png"):
             copied += 1
-        if copy_file(q_root / "diag" / "qa_sweeplabs.png", pv / "99_预览_扫秒帧率实验包AB.png"):
+        if copy_file(q_root / "diag" / "qa_30hz_flagship.png", pv / "15_预览总览_12Hz与30Hz高频扫秒升级.png"):
+            copied += 1
+        if copy_file(q_root / "diag" / "15_预览_高频陀飞轮30Hz_ElPrimero30Hz.png", pv / "15_预览_高频陀飞轮30Hz_ElPrimero30Hz.png"):
             copied += 1
         if copy_file(q_root / "diag" / "qa_kinetic_4colors.png", pv / "12_预览总览_歪斜叠字四色合集.png"):
             copied += 1
